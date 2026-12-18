@@ -1,0 +1,39 @@
+/* 1 #countLabel {
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    font-family: Helvetica;
+}
+
+#btnCountainer {
+    text-align: center;
+}
+
+.buttons {
+    padding: 10px 20px;
+    font-size: 1.5em;
+    color: rgb(46, 111, 214);
+    background-color: rgb(1, 10, 18);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0, 25s;
+}
+
+.buttons:hover {
+    background-color: rgb(203, 198, 191);
+} */
+/* ------------------------------------------------------------------------- */
+body {
+    font-family: Verdana;
+    text-align: center;
+}
+
+#myButton {
+    font-size: 5em;
+    padding: 7px 30px;
+    border-radius: 10px;
+}
+
+.myLabels {
+    font-size: 10em;
+}
